@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kelvin Light — Início</title>
+
+  <!-- Ícones do Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Metadados básicos -->
+  <meta name="theme-color" content="#000000" />
+  <meta name="description" content="Casa Blanca — Decorações 3D em gesso para transformar seu lar." />
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" role="banner">
+    <div class="interface" id="centro.html">
+      <section class="logo" aria-label="Logomarca">
+        <h1 aria-label="Casa Blanca">Kelvin Light</h1>
+      </section>
+
+      <section class="menu-desktop" aria-label="Menu principal">
+        <nav aria-label="Navegação principal">
+          <ul class="menu">
+            <li><a href="#sobre-nos">Sobre nós</a></li>
+            <li><a href="#transforme-seu-lar">Emotions lights</a></li>
+            <li><a href="catalogo.html">Molde o seu ambiente</a></li>
+          </ul>
+        </nav>
+      </section>
+
+      <section class="btn-contato">
+        <a class="btn-outline" href="#contato" aria-label="Ir para contato">
+          <i class="bi bi-telephone" aria-hidden="true"></i> Contato
+        </a>
+      </section>
+    </div>
+
+    <!-- Controles de acessibilidade -->
+      
+
+    <div class="interface accessibility-controls" role="region" aria-label="Controles de acessibilidade">
+      <button id="toggle-audio" class="btn-outline" aria-pressed="false" role="switch" aria-label="Ativar leitura em voz alta">
+        🔊 Áudio
+      </button>
+      <button id="toggle-images" class="btn-outline" aria-pressed="true" role="switch" aria-label="Ocultar imagens">
+        🖼️ Imagens
+      </button>
+      <button id="toggle-colorblind" class="btn-outline" aria-pressed="false" role="switch" aria-label="Ativar filtro para daltonismo">
+        👁️ Daltonismo
+       </button>
+            <button id="Ocult" class="btn-outline" aria-pressed="true" role="switch" aria-label="Ocultação de acessibilidade" oneclick="hideShow()">Acessibilidade
+        </button>
+      </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    
+    <!-- HERO -->
+    <section class="hero-site" aria-label="Destaque">
+      <div class="interface">
+        <div class="txt-hero">
+          <h2>Descubra novas <span>iluminações!</span></h2>
+          <p>Para todo cômodo, a fonte de luz faz diferença <span>— e nós podemos mostrar essas opções para você!</span></p>
+          <a class="btn-outline btn-hero" href="catalogo.html">Abrir Seleções</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE NÓS -->
+    <section id="sobre-nos" class="section-pad" aria-labelledby="titulo-sobre-nos">
+      <div class="main-contents-background">
+        <div class="main-content main-content-1">
+          <div class="trip">
+            <h3 id="titulo-sobre-nos">Sobre nós</h3>
+            <p>
+              Olá! Somos a Kelvin Light. Especialistas em iluminação ambiente,
+              transformamos sua casa com um toque de excelência.
+              Deixe seu lar mais belo e aconchegante com nossas indicações.
+            </p>
+          </div>
+          <img
+            src="/IMG/6-tendencias-em-iluminacao-para-2024.png"
+            loading="lazy"
+            alt="Aplicação de decoração 3D em parede com placas de gesso, estilo moderno e aconchegante">
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANSFORME SEU LAR -->
+    <section id="transforme-seu-lar" class="section-pad" aria-labelledby="titulo-transforme">
+      <div class="main-content main-content-2">
+        <img
+          src="/IMG/Iluminacao-Residencial.png"
+          loading="lazy"
+          alt="Combinação entre paredes e móveis em ambiente decorado">
+        <div class="trip">
+          <h3 id="titulo-transforme">Suas vontades personalizadas</h3>
+          <p>
+            Nossas orientações deixam seu ambiente melhor em pouco tempo!
+            De modelos, fontes e intesidade que se adaptam a diversas situações.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contact-site section-pad" aria-labelledby="titulo-contato">
+      <div class="interface">
+        <article class="txt-contact">
+          <h3 id="titulo-contato">Fale agora com a <span>nossa equipe</span></h3>
+          <p>Mande a sua pergunta ou feedbrack para nós!</p>
+        </article>
+
+        <article class="icons-contact" aria-label="Formas de contato">
+          <div class="flip-card" tabindex="0" aria-label="Cartão que vira ao focar, mostrando o telefone">
+            <div class="flip-card-inner">
+              <div class="flip-card-front" aria-hidden="false">
+                <i class="bi bi-telephone" aria-hidden="true"></i>
+                <p>Ligar</p>
+              </div>
+              <div class="flip-card-back" aria-hidden="true">
+                <p>(44) 99841-6656</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-item">
+        <a href="https://www.instagram.com/casa_blanca_decoracoes3d/" target="_blank" rel="noopener">
+          <i class="bi bi-instagram" aria-hidden="true"></i> Instagram
+        </a>
+      </div>
+      <div class="footer-logo">
+        <img src="/IMG/download.png" alt="Logo Casa Blanca" loading="lazy" />
+      </div>
+    </div>
+    <h4>&copy; 2025 Kelvin Light. Todos os direitos reservados.</h4>
+  </footer>
+
+  <!-- Região para mensagens de acessibilidade -->
+  <div class="visually-hidden" aria-live="polite" aria-atomic="true" id="a11y-status"></div>
+
+  <!-- Filtro SVG para daltonismo -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none;">
+    <filter id="protanopia">
+      <feColorMatrix type="matrix" values="
+        0.567 0.433 0 0 0
+        0.558 0.442 0 0 0
+        0     0.242 0.758 0 0
+        0     0     0     1 0" />
+    </filter>
+  </svg>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
